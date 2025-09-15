@@ -1,0 +1,6 @@
+CSV_File,Total_Rows,Unique_Dates,Date_Range,File_Size_KB
+supply_scenario.csv,78,10,05/09/2025 to 14/09/2025,6.58
+zone_generation.csv,100,10,05/09/2025 to 14/09/2025,9.23
+production_cost.csv,60,9,06/09/2025 to 14/09/2025,3.21
+interconnector.csv,24,4,05/09/2025 to 14/09/2025,2.66
+zone_demand.csv,90,9,06/09/2025 to 14/09/2025,5.15

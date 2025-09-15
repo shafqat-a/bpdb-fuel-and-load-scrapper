@@ -1,0 +1,36 @@
+Date,PDF_File,Row_Number,Metric,Unit,Value,Additional_Info
+14/09/2025,page1_14_09_2025_row1.pdf,1,nergy Flow from East to West:,KWHr:,0.0,Import through HVDC C/B Interconnector:
+14/09/2025,page1_14_09_2025_row1.pdf,1,Import through HVDC C/B Interconnector:,MKWHr:,21.176,Peak Hr Flow
+14/09/2025,page1_14_09_2025_row1.pdf,1,nergy Flow from West to East:,KWHr:,46542381.17,Import through Adani C/B Interconnector:
+14/09/2025,page1_14_09_2025_row1.pdf,1,Import through Adani C/B Interconnector:,MKWHr:,18.239327,Peak Hr Flow
+14/09/2025,page1_14_09_2025_row1.pdf,1,Import through Cumilla C/B Interconnector:,MKWHr:,1.0368,Peak Hr Flow
+14/09/2025,page1_14_09_2025_row1.pdf,1,Maximum Power Flow (W-E):,MW:,2524.0,Total Import through C/B Interconnector:
+14/09/2025,page1_14_09_2025_row1.pdf,1,Total Import through C/B Interconnector:,MKWHr:,40.452127,Peak Hr Flow
+10/09/2025,page1_10_09_2025_row5.pdf,5,Energy Flow from East to West:,KWHr:,0.0,Import through HVDC C/B Interconnector:
+10/09/2025,page1_10_09_2025_row5.pdf,5,Import through HVDC C/B Interconnector:,MKWHr:,22.12509,Peak Hr Flow
+10/09/2025,page1_10_09_2025_row5.pdf,5,Energy Flow from West to East:,KWHr:,48830066.43,Import through Adani C/B Interconnector:
+10/09/2025,page1_10_09_2025_row5.pdf,5,Import through Adani C/B Interconnector:,MKWHr:,19.553818,Peak Hr Flow
+10/09/2025,page1_10_09_2025_row5.pdf,5,Import through Cumilla C/B Interconnector:,MKWHr:,1.12704,Peak Hr Flow
+10/09/2025,page1_10_09_2025_row5.pdf,5,Maximum Power Flow (W-E):,MW:,2626.0,Total Import through C/B Interconnector:
+10/09/2025,page1_10_09_2025_row5.pdf,5,Total Import through C/B Interconnector:,MKWHr:,42.805948,Peak Hr Flow
+06/09/2025,page1_06_09_2025_row9.pdf,9,Energy Flow from East to West:,KWHr:,0.0,Import through HVDC C/B Interconnector:
+06/09/2025,page1_06_09_2025_row9.pdf,9,Import through HVDC C/B Interconnector:,MKWHr:,22.41309,eak Hr Flo
+06/09/2025,page1_06_09_2025_row9.pdf,9,Energy Flow from West to East:,KWHr:,51724327.38,Import through Adani C/B Interconnector:
+06/09/2025,page1_06_09_2025_row9.pdf,9,Import through Adani C/B Interconnector:,MKWHr:,29.906276,eak Hr Fl1o
+06/09/2025,page1_06_09_2025_row9.pdf,9,Import through Cumilla C/B Interconnector:,MKWHr:,1.11648,eak Hr Flo
+06/09/2025,page1_06_09_2025_row9.pdf,9,Maximum Power Flow (W-E):,MW:,2658.0,Total Import through C/B Interconnector:
+06/09/2025,page1_06_09_2025_row9.pdf,9,Total Import through C/B Interconnector:,MKWHr:,53.435846,eak Hr Fl2o
+05/09/2025,page1_05_09_2025_row10.pdf,10,Energy Flow from East to West:,KWHr:,0.0,0.0
+05/09/2025,page1_05_09_2025_row10.pdf,10,Energy Flow from West to East:,KWHr:,0.0,51850000.1
+05/09/2025,page1_05_09_2025_row10.pdf,10,Maximum Power Flow (W-E):,MW:,0.0,2798.0
+31/12/2024,old_format_20241231.pdf,1,Export from East to West,MW,754.0,Maximum Power Flow
+31/12/2024,old_format_20241231.pdf,1,Import from West to East,MW,0.0,Maximum Power Flow
+14/09/2025,page1_14_09_2025_row1.pdf,2,nergy Flow from East to West:,KWHr:,0.0,Import through HVDC C/B Interconnector:
+14/09/2025,page1_14_09_2025_row1.pdf,2,Import through HVDC C/B Interconnector:,MKWHr:,21.176,Peak Hr Flow
+14/09/2025,page1_14_09_2025_row1.pdf,2,nergy Flow from West to East:,KWHr:,46542381.17,Import through Adani C/B Interconnector:
+14/09/2025,page1_14_09_2025_row1.pdf,2,Import through Adani C/B Interconnector:,MKWHr:,18.239327,Peak Hr Flow
+14/09/2025,page1_14_09_2025_row1.pdf,2,Import through Cumilla C/B Interconnector:,MKWHr:,1.0368,Peak Hr Flow
+14/09/2025,page1_14_09_2025_row1.pdf,2,Maximum Power Flow (W-E):,MW:,2524.0,Total Import through C/B Interconnector:
+14/09/2025,page1_14_09_2025_row1.pdf,2,Total Import through C/B Interconnector:,MKWHr:,40.452127,Peak Hr Flow
+31/12/2024,old_format_20241231.pdf,3,Export from East to West,MW,754.0,Maximum Power Flow
+31/12/2024,old_format_20241231.pdf,3,Import from West to East,MW,0.0,Maximum Power Flow

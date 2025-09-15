@@ -1,0 +1,91 @@
+Date,PDF_File,Row_Number,Metric,Value,Unit,Time
+14/09/2025,page1_14_09_2025_row1.pdf,1,Day Peak Generation,0.0,,Energy Generated
+14/09/2025,page1_14_09_2025_row1.pdf,1,Day Peak Demand,0.0,,Energy Unserverd
+14/09/2025,page1_14_09_2025_row1.pdf,1,Evening Peak Generation,0.0,,Energy Demand
+14/09/2025,page1_14_09_2025_row1.pdf,1,Evening Peak Demand,0.0,,Maximum Temperature
+14/09/2025,page1_14_09_2025_row1.pdf,1,Minimum Generation of the Day,0.0,,Total Gas Supplied
+14/09/2025,page1_14_09_2025_row1.pdf,1,Maximum Generation of the Day,0.0,,Production Cost per KWHr
+13/09/2025,page1_13_09_2025_row2.pdf,2,Day Peak Generation,0.0,Energy Generated,"323.93571MKWHr."
+13/09/2025,page1_13_09_2025_row2.pdf,2,Day Peak Demand,0.0,Energy Unserverd,"2.86700MKWHr."
+13/09/2025,page1_13_09_2025_row2.pdf,2,Evening Peak Generation,0.0,Energy Demand,"326.80271MKWHr."
+13/09/2025,page1_13_09_2025_row2.pdf,2,Evening Peak Demand,0.0,Maximum Temperature,"32.20°C"
+13/09/2025,page1_13_09_2025_row2.pdf,2,Minimum Generation of the Day,0.0,Total Gas Supplied,"1055.74MMCFD"
+13/09/2025,page1_13_09_2025_row2.pdf,2,Maximum Generation of the Day,0.0,Production Cost per KWHr,"6.13877Tk."
+13/09/2025,page1_13_09_2025_row2.pdf,2,Energy Generated,323.93571,.,
+13/09/2025,page1_13_09_2025_row2.pdf,2,Energy Unserverd,2.867,.,
+13/09/2025,page1_13_09_2025_row2.pdf,2,Energy Demand,326.80271,.,
+13/09/2025,page1_13_09_2025_row2.pdf,2,Maximum Temperature,32.2,.,
+13/09/2025,page1_13_09_2025_row2.pdf,2,Total Gas Supplied,1055.74,.,
+13/09/2025,page1_13_09_2025_row2.pdf,2,Production Cost per KWHr,6.13877,.,
+12/09/2025,page1_12_09_2025_row3.pdf,3,Day Peak Generation,0.0,Energy Generated,"353.28146MKWHr."
+12/09/2025,page1_12_09_2025_row3.pdf,3,Day Peak Demand,0.0,Energy Unserverd,"4.10100MKWHr."
+12/09/2025,page1_12_09_2025_row3.pdf,3,Evening Peak Generation,0.0,Energy Demand,"357.38246MKWHr."
+12/09/2025,page1_12_09_2025_row3.pdf,3,Evening Peak Demand,0.0,Maximum Temperature,"33.20°C"
+12/09/2025,page1_12_09_2025_row3.pdf,3,Minimum Generation of the Day,0.0,Total Gas Supplied,"1045.00MMCFD"
+12/09/2025,page1_12_09_2025_row3.pdf,3,Maximum Generation of the Day,0.0,Production Cost per KWHr,"6.98259Tk."
+12/09/2025,page1_12_09_2025_row3.pdf,3,Energy Generated,353.28146,.,
+12/09/2025,page1_12_09_2025_row3.pdf,3,Energy Unserverd,4.101,.,
+12/09/2025,page1_12_09_2025_row3.pdf,3,Energy Demand,357.38246,.,
+12/09/2025,page1_12_09_2025_row3.pdf,3,Maximum Temperature,33.2,.,
+12/09/2025,page1_12_09_2025_row3.pdf,3,Total Gas Supplied,1045.0,.,
+12/09/2025,page1_12_09_2025_row3.pdf,3,Production Cost per KWHr,6.98259,.,
+11/09/2025,page1_11_09_2025_row4.pdf,4,Day Peak Generation,0.0,,Energy Generated
+11/09/2025,page1_11_09_2025_row4.pdf,4,Day Peak Demand,0.0,,Energy Unserverd
+11/09/2025,page1_11_09_2025_row4.pdf,4,Evening Peak Generation,0.0,,Energy Demand
+11/09/2025,page1_11_09_2025_row4.pdf,4,Evening Peak Demand,0.0,,Maximum Temperature
+11/09/2025,page1_11_09_2025_row4.pdf,4,Minimum Generation of the Day,0.0,,Total Gas Supplied
+11/09/2025,page1_11_09_2025_row4.pdf,4,Maximum Generation of the Day,0.0,,Production Cost per KWHr
+10/09/2025,page1_10_09_2025_row5.pdf,5,Day Peak Generation,0.0,,Energy Generated
+10/09/2025,page1_10_09_2025_row5.pdf,5,Day Peak Demand,0.0,,Energy Unserverd
+10/09/2025,page1_10_09_2025_row5.pdf,5,Evening Peak Generation,0.0,,Energy Demand
+10/09/2025,page1_10_09_2025_row5.pdf,5,Evening Peak Demand,0.0,,Maximum Temperature
+10/09/2025,page1_10_09_2025_row5.pdf,5,Minimum Generation of the Day,0.0,,Total Gas Supplied
+10/09/2025,page1_10_09_2025_row5.pdf,5,Maximum Generation of the Day,0.0,,Production Cost per KWHr
+09/09/2025,page1_09_09_2025_row6.pdf,6,Day Peak Generation,0.0,,Energy Generated
+09/09/2025,page1_09_09_2025_row6.pdf,6,Day Peak Demand,0.0,,Energy Unserverd
+09/09/2025,page1_09_09_2025_row6.pdf,6,Evening Peak Generation,0.0,,Energy Demand
+09/09/2025,page1_09_09_2025_row6.pdf,6,Evening Peak Demand,0.0,,Maximum Temperature
+09/09/2025,page1_09_09_2025_row6.pdf,6,Minimum Generation of the Day,0.0,,Total Gas Supplied
+09/09/2025,page1_09_09_2025_row6.pdf,6,Maximum Generation of the Day,0.0,,Production Cost per KWHr
+08/09/2025,page1_08_09_2025_row7.pdf,7,Day Peak Generation,0.0,,Energy Generated
+08/09/2025,page1_08_09_2025_row7.pdf,7,Day Peak Demand,0.0,,Energy Unserverd
+08/09/2025,page1_08_09_2025_row7.pdf,7,Evening Peak Generation,0.0,,Energy Demand
+08/09/2025,page1_08_09_2025_row7.pdf,7,Evening Peak Demand,0.0,,Maximum Temperature
+08/09/2025,page1_08_09_2025_row7.pdf,7,Minimum Generation of the Day,0.0,,Total Gas Supplied
+08/09/2025,page1_08_09_2025_row7.pdf,7,Maximum Generation of the Day,0.0,,Production Cost per KWHr
+07/09/2025,page1_07_09_2025_row8.pdf,8,Day Peak Generation,0.0,Energy Generated,"342.83098MKWHr."
+07/09/2025,page1_07_09_2025_row8.pdf,8,Day Peak Demand,0.0,Energy Unserverd,"1.63000MKWHr."
+07/09/2025,page1_07_09_2025_row8.pdf,8,Evening Peak Generation,0.0,Energy Demand,"344.46098MKWHr."
+07/09/2025,page1_07_09_2025_row8.pdf,8,Evening Peak Demand,0.0,Maximum Temperature,"33.30°C"
+07/09/2025,page1_07_09_2025_row8.pdf,8,Minimum Generation of the Day,0.0,Total Gas Supplied,"1010.08MMCFD"
+07/09/2025,page1_07_09_2025_row8.pdf,8,Maximum Generation of the Day,0.0,Production Cost per KWHr,"6.29557Tk."
+07/09/2025,page1_07_09_2025_row8.pdf,8,Energy Generated,342.83098,.,
+07/09/2025,page1_07_09_2025_row8.pdf,8,Energy Unserverd,1.63,.,
+07/09/2025,page1_07_09_2025_row8.pdf,8,Energy Demand,344.46098,.,
+07/09/2025,page1_07_09_2025_row8.pdf,8,Maximum Temperature,33.3,.,
+07/09/2025,page1_07_09_2025_row8.pdf,8,Total Gas Supplied,1010.08,.,
+07/09/2025,page1_07_09_2025_row8.pdf,8,Production Cost per KWHr,6.29557,.,
+06/09/2025,page1_06_09_2025_row9.pdf,9,Day Peak Generation,0.0,,Energy Generated
+06/09/2025,page1_06_09_2025_row9.pdf,9,Day Peak Demand,0.0,,Energy Unserverd
+06/09/2025,page1_06_09_2025_row9.pdf,9,Evening Peak Generation,0.0,,Energy Demand
+06/09/2025,page1_06_09_2025_row9.pdf,9,Evening Peak Demand,0.0,,Maximum Temperature
+06/09/2025,page1_06_09_2025_row9.pdf,9,Minimum Generation of the Day,0.0,,Total Gas Supplied
+06/09/2025,page1_06_09_2025_row9.pdf,9,Maximum Generation of the Day,0.0,,Production Cost per KWHr
+05/09/2025,page1_05_09_2025_row10.pdf,10,Day Peak Generation,0.0,14408.28MW12:00 Hr.,
+05/09/2025,page1_05_09_2025_row10.pdf,10,Day Peak Demand,0.0,14444.86MW12:00 Hr.,
+05/09/2025,page1_05_09_2025_row10.pdf,10,Evening Peak Generation,0.0,15986.38MW19:30 Hr.,
+05/09/2025,page1_05_09_2025_row10.pdf,10,Evening Peak Demand,0.0,16140.38MW19:30 Hr.,
+05/09/2025,page1_05_09_2025_row10.pdf,10,Minimum Generation of the Day,0.0,12977.87MW08:00 Hr.,
+05/09/2025,page1_05_09_2025_row10.pdf,10,Maximum Generation of the Day,0.0,15986.38MW19:30 Hr.,
+31/12/2024,old_format_20241231.pdf,1,Day Peak Generation,9932.0,MW,12:00
+31/12/2024,old_format_20241231.pdf,1,Evening Peak Generation,10613.0,MW,18:00
+31/12/2024,old_format_20241231.pdf,1,Total Generation,219.049,MKWH,
+14/09/2025,page1_14_09_2025_row1.pdf,2,Day Peak Generation,0.0,,Energy Generated
+14/09/2025,page1_14_09_2025_row1.pdf,2,Day Peak Demand,0.0,,Energy Unserverd
+14/09/2025,page1_14_09_2025_row1.pdf,2,Evening Peak Generation,0.0,,Energy Demand
+14/09/2025,page1_14_09_2025_row1.pdf,2,Evening Peak Demand,0.0,,Maximum Temperature
+14/09/2025,page1_14_09_2025_row1.pdf,2,Minimum Generation of the Day,0.0,,Total Gas Supplied
+14/09/2025,page1_14_09_2025_row1.pdf,2,Maximum Generation of the Day,0.0,,Production Cost per KWHr
+31/12/2024,old_format_20241231.pdf,3,Day Peak Generation,9932.0,MW,12:00
+31/12/2024,old_format_20241231.pdf,3,Evening Peak Generation,10613.0,MW,18:00
+31/12/2024,old_format_20241231.pdf,3,Total Generation,219.049,MKWH,
